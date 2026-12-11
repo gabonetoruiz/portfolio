@@ -37,7 +37,14 @@ export default function Contact() {
       const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ access_key: site.formKey, botcheck, ...values }),
+        body: JSON.stringify({
+          access_key: site.formKey,
+          botcheck,
+          ...values,
+          // Cómo se ve en la bandeja de entrada: quién escribe y que viene del portfolio.
+          from_name: `${values.name} (Portfolio)`,
+          subject: `New project inquiry: ${values.subject}`,
+        }),
         signal: AbortSignal.timeout(15000),
       });
       const data = await res.json();
