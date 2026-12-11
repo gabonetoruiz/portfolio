@@ -4,11 +4,12 @@ export const site = {
   // Dominio público, por ejemplo 'https://gabrielruiz.us'. Vacío: se toma del hosting.
   url: 'https://gabrielruiz.us',
   tagline: 'Freelance Senior UI/UX Designer & Framer Developer',
+  headerTagline: 'Senior UI/UX designer for product teams',
   email: 'info@gabrielruiz.us',
   phone: '+1 770 737 1433',
   location: 'Managua, Nicaragua',
   timeZone: 'America/Managua',
-  copyright: '© 2024 Gabriel Ruiz. All rights reserved.',
+  copyright: `© ${new Date().getFullYear()} Gabriel Ruiz. All rights reserved.`,
   // Access key de https://web3forms.com (es pública, puede ir en el código).
   // Mientras esté vacía, el formulario abre un borrador en la app de correo.
   formKey: 'd1e20c6f-9951-4b0f-bc68-583c5bc8a798',
@@ -44,6 +45,7 @@ export const clients = [
   [191, 45], [175, 28], [154, 20], [93, 51], [91, 40],
   [93, 41], [163, 40], [61, 61], [89, 61], [127, 51],
 ].map(([width, height], i) => ({
+  name: ['AC Milan', 'Kraken', 'Tesla', 'New Balance', 'beIN Media Group', 'Qatar Sports Investments', 'National Bank of Abu Dhabi', 'Paris Saint-Germain', 'Emirates', 'HopHop Brand Studio'][i],
   src: `/images/clients/client-${String(i + 1).padStart(2, '0')}.webp`,
   width,
   height,
@@ -76,7 +78,7 @@ export const testimonials = [
   {
     text: 'You can trust Gabriel with complex work. He takes ownership, asks the right questions, and follows through. Having him on the team raised the overall quality bar for design.',
     name: 'Jonathan Rostran',
-    role: 'Head of Software Engineer',
+    role: 'Head of Software Engineering',
     company: 'Yellowdig',
   },
   {

@@ -1,79 +1,5 @@
 [
   {
-    "slug": "logofolio",
-    "title": "Logofolio",
-    "year": "2025",
-    "cover": "/images/projects/logofolio/cover.webp",
-    "headline": "Logofolio",
-    "subtitle": "Unlocking Brand Potential with Creative Solutions",
-    "intro": [
-      {
-        "type": "p",
-        "html": "For the past nine years, I have had the privilege of helping brands elevate their work with creative solutions. Please take a moment to browse through the logos and identities I have developed below. If you feel inspired to enhance your visual branding, please don't hesitate to reach out to me. I'm here to help."
-      }
-    ],
-    "sections": [],
-    "gallery": [
-      [
-        {
-          "src": "/images/projects/logofolio/gallery-01.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-02.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-03.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-04.webp",
-          "width": 389,
-          "height": 389
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/logofolio/gallery-05.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-06.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-07.webp",
-          "width": 389,
-          "height": 389
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/logofolio/gallery-08.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-09.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/logofolio/gallery-10.webp",
-          "width": 389,
-          "height": 389
-        }
-      ]
-    ],
-    "wide": []
-  },
-  {
     "slug": "emirates-app-ui-ux-design",
     "title": "Emirates App UI/UX Design",
     "year": "2024",
@@ -220,316 +146,6 @@
     "wide": []
   },
   {
-    "slug": "buildog-branding-corporate-identity",
-    "title": "Buildog Branding & Corporate Identity",
-    "year": "2023",
-    "cover": "/images/projects/buildog-branding-corporate-identity/cover.webp",
-    "headline": "Buildog Branding &amp; Corporate Identity",
-    "intro": [
-      {
-        "type": "p",
-        "html": "Buildog is an industrial architecture studio defined by strength, precision, and structural clarity. This project focused on developing a strategic brand identity that could clearly express those values while supporting long-term growth across digital and physical environments."
-      }
-    ],
-    "sections": [
-      {
-        "heading": "Challenge",
-        "body": [
-          {
-            "type": "p",
-            "html": "The main challenge was to define a brand that felt robust and architectural without relying on visual clichés commonly associated with industrial design. Buildog needed a precise positioning and a visual language that could communicate confidence, discipline, and professionalism, while remaining flexible enough to adapt to different contexts and scales."
-          }
-        ],
-        "image": "/images/projects/buildog-branding-corporate-identity/section-1.webp",
-        "imageSide": "right"
-      },
-      {
-        "heading": "Solution",
-        "body": [
-          {
-            "type": "p",
-            "html": "The brand strategy centered on structure, balance, and intentional restraint. The identity system was designed around geometric construction and symmetry, using form and proportion to convey strength rather than ornamentation. This approach allowed the logo and visual language to feel purposeful, timeless, and aligned with architectural thinking, while providing a solid foundation for future applications."
-          }
-        ],
-        "image": "/images/projects/buildog-branding-corporate-identity/section-2.webp",
-        "imageSide": "left"
-      },
-      {
-        "heading": "My Role",
-        "body": [
-          {
-            "type": "p",
-            "html": "I was responsible for defining the brand direction and translating the studio’s values into a coherent visual system. My role included brand positioning, concept development, and the creation of a flexible identity framework that could be consistently applied across touchpoints, ensuring clarity, longevity, and scalability."
-          }
-        ],
-        "image": "/images/projects/buildog-branding-corporate-identity/section-3.webp",
-        "imageSide": "right"
-      }
-    ],
-    "gallery": [
-      [
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-01.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-02.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-03.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-04.webp",
-          "width": 389,
-          "height": 219
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-05.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-06.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-07.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-08.webp",
-          "width": 389,
-          "height": 219
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-09.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-10.webp",
-          "width": 389,
-          "height": 219
-        },
-        {
-          "src": "/images/projects/buildog-branding-corporate-identity/gallery-11.webp",
-          "width": 389,
-          "height": 219
-        }
-      ]
-    ],
-    "wide": []
-  },
-  {
-    "slug": "goal-app-ui-ux-design",
-    "title": "GOAL App UI/UX Design",
-    "year": "2023",
-    "cover": "/images/projects/goal-app-ui-ux-design/cover.webp",
-    "headline": "GOAL App UI/UX Design",
-    "intro": [
-      {
-        "type": "p",
-        "html": "GOAL is a mobile app designed to bring global soccer news, photos, and video into a single, easy-to-navigate experience. As a lifelong soccer fan, this project was especially meaningful to me, as it allowed me to work at the intersection of product design and a sport I have followed closely for years. The goal was to create an app that feels fast, intuitive, and engaging for fans who consume soccer content daily."
-      }
-    ],
-    "sections": [
-      {
-        "heading": "Challenge",
-        "body": [
-          {
-            "type": "p",
-            "html": "Soccer content moves fast and comes in high volume. The main challenge was organizing large amounts of constantly updated news, media, and match-related content into an interface that felt clear rather than overwhelming. The app needed to support a range of browsing behaviors, from casual scrolling to focused reading, while keeping photos and video central to the experience."
-          },
-          {
-            "type": "p",
-            "html": "Another key challenge was usability across a wide age range. The interface had to feel familiar and approachable for younger users without alienating older fans who may be less comfortable navigating complex mobile apps."
-          }
-        ]
-      },
-      {
-        "heading": "Solution",
-        "body": [
-          {
-            "type": "p",
-            "html": "The solution focused on clarity, consistency, and ease of use. I designed a simple, predictable navigation system, supported by consistent iconography and visual patterns throughout the app. Content categories were clearly defined to help users quickly understand where they are and what type of content they are browsing."
-          },
-          {
-            "type": "p",
-            "html": "We reduced unnecessary friction in key flows by removing redundant confirmations and simplifying account-related interactions. Usability testing across different age groups validated that users could navigate the app confidently with minimal guidance. The result was an experience that feels intuitive, media-first, and easy to return to on a daily basis."
-          }
-        ],
-        "image": "/images/projects/goal-app-ui-ux-design/section-2.webp",
-        "imageSide": "left"
-      },
-      {
-        "heading": "My Role",
-        "body": [
-          {
-            "type": "p",
-            "html": "I worked closely with the <strong>Performing Gaming</strong> team on UX and UI design, focusing on information architecture, interaction clarity, and visual consistency. I contributed to defining how content was structured, how users navigate between sections, and how design patterns could scale as the app continued to grow."
-          },
-          {
-            "type": "p",
-            "html": "My personal passion for soccer influenced many of these decisions. I approached the design from a fan’s perspective, thinking about how I naturally look for news, highlights, and updates during and between matches. This helped ground design decisions in real usage behavior rather than assumptions."
-          }
-        ],
-        "image": "/images/projects/goal-app-ui-ux-design/section-3.webp",
-        "imageSide": "right"
-      }
-    ],
-    "gallery": [
-      [
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-01.webp",
-          "width": 389,
-          "height": 690
-        },
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-02.webp",
-          "width": 389,
-          "height": 690
-        },
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-03.webp",
-          "width": 389,
-          "height": 690
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-04.webp",
-          "width": 389,
-          "height": 690
-        },
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-05.webp",
-          "width": 389,
-          "height": 690
-        },
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-06.webp",
-          "width": 389,
-          "height": 690
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-07.webp",
-          "width": 389,
-          "height": 690
-        },
-        {
-          "src": "/images/projects/goal-app-ui-ux-design/gallery-08.webp",
-          "width": 389,
-          "height": 690
-        }
-      ]
-    ],
-    "wide": []
-  },
-  {
-    "slug": "kraken-illustration-rebranding",
-    "title": "Kraken Illustration Rebranding",
-    "year": "2023",
-    "cover": "/images/projects/kraken-illustration-rebranding/cover.webp",
-    "headline": "Kraken Illustration Rebranding",
-    "intro": [
-      {
-        "type": "p",
-        "html": "I have collaborated with Kraken for a few years and have developed design work I am proud of, which is valuable to share. One of these designs is the rebranding illustrations."
-      },
-      {
-        "type": "p",
-        "html": "In the dynamic world of cryptocurrencies, few names carry the weight and power of Kraken, the world's largest Bitcoin exchange. As Kraken undertakes a journey of rebranding and transformation, it's essential to remember that this process isn't limited to just logos and slogans; it's a full-scale transformation of identity – including a series of illustrations for the rebranding of Kraken."
-      },
-      {
-        "type": "p",
-        "html": "Before we dive into the world of illustrations, let's take a quick look at what Kraken represents. Established in 2011, Kraken has evolved to become a cryptocurrency juggernaut, offering a platform for trading and investing in digital assets. Known for its commitment to security and transparency, it's only fitting that the rebranding process reflects these values."
-      }
-    ],
-    "sections": [],
-    "gallery": [
-      [
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-01.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-02.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-03.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-04.webp",
-          "width": 389,
-          "height": 389
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-05.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-06.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-07.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-08.webp",
-          "width": 389,
-          "height": 389
-        }
-      ],
-      [
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-09.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-10.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-11.webp",
-          "width": 389,
-          "height": 389
-        },
-        {
-          "src": "/images/projects/kraken-illustration-rebranding/gallery-12.webp",
-          "width": 389,
-          "height": 389
-        }
-      ]
-    ],
-    "wide": []
-  },
-  {
     "slug": "ac-milan-ios-app",
     "title": "AC Milan iOS App",
     "year": "2023",
@@ -665,6 +281,113 @@
         },
         {
           "src": "/images/projects/ac-milan-ios-app/gallery-11.webp",
+          "width": 389,
+          "height": 690
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "goal-app-ui-ux-design",
+    "title": "GOAL App UI/UX Design",
+    "year": "2023",
+    "cover": "/images/projects/goal-app-ui-ux-design/cover.webp",
+    "headline": "GOAL App UI/UX Design",
+    "intro": [
+      {
+        "type": "p",
+        "html": "GOAL is a mobile app designed to bring global soccer news, photos, and video into a single, easy-to-navigate experience. As a lifelong soccer fan, this project was especially meaningful to me, as it allowed me to work at the intersection of product design and a sport I have followed closely for years. The goal was to create an app that feels fast, intuitive, and engaging for fans who consume soccer content daily."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "Soccer content moves fast and comes in high volume. The main challenge was organizing large amounts of constantly updated news, media, and match-related content into an interface that felt clear rather than overwhelming. The app needed to support a range of browsing behaviors, from casual scrolling to focused reading, while keeping photos and video central to the experience."
+          },
+          {
+            "type": "p",
+            "html": "Another key challenge was usability across a wide age range. The interface had to feel familiar and approachable for younger users without alienating older fans who may be less comfortable navigating complex mobile apps."
+          }
+        ]
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "The solution focused on clarity, consistency, and ease of use. I designed a simple, predictable navigation system, supported by consistent iconography and visual patterns throughout the app. Content categories were clearly defined to help users quickly understand where they are and what type of content they are browsing."
+          },
+          {
+            "type": "p",
+            "html": "We reduced unnecessary friction in key flows by removing redundant confirmations and simplifying account-related interactions. Usability testing across different age groups validated that users could navigate the app confidently with minimal guidance. The result was an experience that feels intuitive, media-first, and easy to return to on a daily basis."
+          }
+        ],
+        "image": "/images/projects/goal-app-ui-ux-design/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I worked closely with the <strong>Performing Gaming</strong> team on UX and UI design, focusing on information architecture, interaction clarity, and visual consistency. I contributed to defining how content was structured, how users navigate between sections, and how design patterns could scale as the app continued to grow."
+          },
+          {
+            "type": "p",
+            "html": "My personal passion for soccer influenced many of these decisions. I approached the design from a fan’s perspective, thinking about how I naturally look for news, highlights, and updates during and between matches. This helped ground design decisions in real usage behavior rather than assumptions."
+          }
+        ],
+        "image": "/images/projects/goal-app-ui-ux-design/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-01.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-02.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-03.webp",
+          "width": 389,
+          "height": 690
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-04.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-05.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-06.webp",
+          "width": 389,
+          "height": 690
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-07.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-08.webp",
           "width": 389,
           "height": 690
         }
@@ -938,6 +661,283 @@
           "src": "/images/projects/national-bank-of-abu-dhabi/gallery-08.webp",
           "width": 389,
           "height": 632
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "buildog-branding-corporate-identity",
+    "title": "Buildog Branding & Corporate Identity",
+    "year": "2023",
+    "cover": "/images/projects/buildog-branding-corporate-identity/cover.webp",
+    "headline": "Buildog Branding &amp; Corporate Identity",
+    "intro": [
+      {
+        "type": "p",
+        "html": "Buildog is an industrial architecture studio defined by strength, precision, and structural clarity. This project focused on developing a strategic brand identity that could clearly express those values while supporting long-term growth across digital and physical environments."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "The main challenge was to define a brand that felt robust and architectural without relying on visual clichés commonly associated with industrial design. Buildog needed a precise positioning and a visual language that could communicate confidence, discipline, and professionalism, while remaining flexible enough to adapt to different contexts and scales."
+          }
+        ],
+        "image": "/images/projects/buildog-branding-corporate-identity/section-1.webp",
+        "imageSide": "right"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "The brand strategy centered on structure, balance, and intentional restraint. The identity system was designed around geometric construction and symmetry, using form and proportion to convey strength rather than ornamentation. This approach allowed the logo and visual language to feel purposeful, timeless, and aligned with architectural thinking, while providing a solid foundation for future applications."
+          }
+        ],
+        "image": "/images/projects/buildog-branding-corporate-identity/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I was responsible for defining the brand direction and translating the studio’s values into a coherent visual system. My role included brand positioning, concept development, and the creation of a flexible identity framework that could be consistently applied across touchpoints, ensuring clarity, longevity, and scalability."
+          }
+        ],
+        "image": "/images/projects/buildog-branding-corporate-identity/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-01.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-02.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-03.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-04.webp",
+          "width": 389,
+          "height": 219
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-05.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-06.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-07.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-08.webp",
+          "width": 389,
+          "height": 219
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-09.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-10.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-11.webp",
+          "width": 389,
+          "height": 219
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "kraken-illustration-rebranding",
+    "title": "Kraken Illustration Rebranding",
+    "year": "2023",
+    "cover": "/images/projects/kraken-illustration-rebranding/cover.webp",
+    "headline": "Kraken Illustration Rebranding",
+    "intro": [
+      {
+        "type": "p",
+        "html": "I have collaborated with Kraken for a few years and have developed design work I am proud of, which is valuable to share. One of these designs is the rebranding illustrations."
+      },
+      {
+        "type": "p",
+        "html": "In the dynamic world of cryptocurrencies, few names carry the weight and power of Kraken, the world's largest Bitcoin exchange. As Kraken undertakes a journey of rebranding and transformation, it's essential to remember that this process isn't limited to just logos and slogans; it's a full-scale transformation of identity – including a series of illustrations for the rebranding of Kraken."
+      },
+      {
+        "type": "p",
+        "html": "Before we dive into the world of illustrations, let's take a quick look at what Kraken represents. Established in 2011, Kraken has evolved to become a cryptocurrency juggernaut, offering a platform for trading and investing in digital assets. Known for its commitment to security and transparency, it's only fitting that the rebranding process reflects these values."
+      }
+    ],
+    "sections": [],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-01.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-02.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-03.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-04.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-05.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-06.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-07.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-08.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-09.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-10.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-11.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-12.webp",
+          "width": 389,
+          "height": 389
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "logofolio",
+    "title": "Logofolio",
+    "year": "2025",
+    "cover": "/images/projects/logofolio/cover.webp",
+    "headline": "Logofolio",
+    "subtitle": "Unlocking Brand Potential with Creative Solutions",
+    "intro": [
+      {
+        "type": "p",
+        "html": "For the past nine years, I have had the privilege of helping brands elevate their work with creative solutions. Please take a moment to browse through the logos and identities I have developed below. If you feel inspired to enhance your visual branding, please don't hesitate to reach out to me. I'm here to help."
+      }
+    ],
+    "sections": [],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/logofolio/gallery-01.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-02.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-03.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-04.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/logofolio/gallery-05.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-06.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-07.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/logofolio/gallery-08.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-09.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-10.webp",
+          "width": 389,
+          "height": 389
         }
       ]
     ],

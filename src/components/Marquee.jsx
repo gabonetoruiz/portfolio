@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 
 // Cinta infinita: el contenido se duplica y se desplaza exactamente la mitad.
-export default function Marquee({ children, duration = 30, gap = 20, repeat = 2, className = '' }) {
+export default function Marquee({ children, duration = 30, gap = 20, repeat = 2, className = '', hidden = false }) {
   const ref = useRef(null);
 
   // No animar lo que no se ve.
@@ -20,7 +20,7 @@ export default function Marquee({ children, duration = 30, gap = 20, repeat = 2,
     </div>
   );
   return (
-    <div ref={ref} className={`marquee ${className}`}>
+    <div ref={ref} className={`marquee ${className}`} aria-hidden={hidden || undefined}>
       <div className="marquee-track" style={{ animationDuration: `${duration}s` }}>
         {group(false)}
         {group(true)}

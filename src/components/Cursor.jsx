@@ -12,6 +12,8 @@ export default function Cursor() {
     let frame = 0;
     const follow = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 0.18;
     const move = (e) => {
+      dot.current.classList.add('is-ready');
+      ring.current.classList.add('is-ready');
       target.x = e.clientX;
       target.y = e.clientY;
       dot.current.style.transform = `translate(${target.x}px, ${target.y}px)`;

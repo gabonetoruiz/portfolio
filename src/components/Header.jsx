@@ -1,12 +1,17 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { nav, site } from '../data/site.js';
 import Logo from './Logo.jsx';
+import { Arrow } from './ArrowButton.jsx';
+import { navPill } from '../motion/navPill.js';
 
 // Se oculta al bajar y reaparece al subir.
 export default function Header() {
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
+  const links = useRef(null);
+
+  useEffect(() => navPill(links.current), []);
 
   useEffect(() => {
     let last = window.scrollY;
@@ -26,6 +31,18 @@ export default function Header() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
+  useEffect(() => {
+    if (!open) return;
+    const close = () => setOpen(false);
+    const outside = (e) => !e.target.closest('.navbar') && close();
+    window.addEventListener('pointerdown', outside);
+    window.addEventListener('scroll', close, { passive: true });
+    return () => {
+      window.removeEventListener('pointerdown', outside);
+      window.removeEventListener('scroll', close);
+    };
+  }, [open]);
+
   return (
     <header className={`header ${hidden && !open ? 'is-hidden' : ''}`}>
       <div className={`navbar ${open ? 'is-open' : ''}`}>
@@ -33,12 +50,13 @@ export default function Header() {
           <Link to="/" className="navbar-brand" aria-label="Home" onClick={() => setOpen(false)}>
             <Logo />
           </Link>
-          <p className="navbar-tagline">{site.tagline}</p>
-          <nav className="navbar-links">
+          <p className="navbar-tagline">{site.headerTagline}</p>
+          <nav ref={links} className="navbar-links" aria-label="Main">
             {nav.map((item) => (
               <Link key={item.to} to={item.to}>{item.label}</Link>
             ))}
           </nav>
+          <Link to="/contact" className="navbar-cta" onClick={() => setOpen(false)}>Start a project <Arrow /></Link>
           <button
             className="navbar-toggle"
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -50,7 +68,7 @@ export default function Header() {
         </div>
         <div className="navbar-drawer">
           <div className="navbar-drawer-clip">
-            <nav className="navbar-menu">
+            <nav className="navbar-menu" aria-label="Menu">
               {nav.map((item, i) => (
                 <Link key={item.to} to={item.to} style={{ '--i': i }} onClick={() => setOpen(false)}>{item.label}</Link>
               ))}
