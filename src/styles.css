@@ -1,3 +1,7 @@
+/* PP Mori (licencia web propia). Regular para el texto y SemiBold para lo destacado. */
+@font-face { font-family: 'PP Mori'; font-weight: 200 500; font-style: normal; font-display: swap; src: url('./fonts/ppmori-regular.woff2') format('woff2'); }
+@font-face { font-family: 'PP Mori'; font-weight: 600 900; font-style: normal; font-display: swap; src: url('./fonts/ppmori-semibold.woff2') format('woff2'); }
+
 :root {
   --white: #fff;
   --black: #000;
@@ -5,7 +9,7 @@
   --muted: #757575;
   --hero: #3d18fc;
   --blue: #2702e5;
-  --sans: 'Geist Variable', sans-serif;
+  --sans: 'PP Mori', 'Geist Variable', sans-serif;
   --mono: 'Geist Mono Variable', monospace;
   --gutter: 24px;
   /* Ritmo vertical: aire grande entre secciones, poco dentro de ellas */
