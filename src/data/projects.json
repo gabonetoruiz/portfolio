@@ -1,0 +1,946 @@
+[
+  {
+    "slug": "logofolio",
+    "title": "Logofolio",
+    "year": "2025",
+    "cover": "/images/projects/logofolio/cover.webp",
+    "headline": "Logofolio",
+    "subtitle": "Unlocking Brand Potential with Creative Solutions",
+    "intro": [
+      {
+        "type": "p",
+        "html": "For the past nine years, I have had the privilege of helping brands elevate their work with creative solutions. Please take a moment to browse through the logos and identities I have developed below. If you feel inspired to enhance your visual branding, please don't hesitate to reach out to me. I'm here to help."
+      }
+    ],
+    "sections": [],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/logofolio/gallery-01.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-02.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-03.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-04.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/logofolio/gallery-05.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-06.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-07.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/logofolio/gallery-08.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-09.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/logofolio/gallery-10.webp",
+          "width": 389,
+          "height": 389
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "emirates-app-ui-ux-design",
+    "title": "Emirates App UI/UX Design",
+    "year": "2024",
+    "cover": "/images/projects/emirates-app-ui-ux-design/cover.webp",
+    "headline": "Emirates App UI/UX Design",
+    "intro": [
+      {
+        "type": "p",
+        "html": "The Emirates mobile app is a complete travel companion that lets users book flights, manage trips, check in, download boarding passes, and view real-time flight updates from a single mobile interface. It also gives access to seat selection, Skywards loyalty management, baggage tracking, and more, making travel simpler and more seamless for passengers: you have control of your journey in your pocket."
+      },
+      {
+        "type": "p",
+        "html": "For this redesign, the goal was to modernize the existing app while making the experience more intuitive and usable. I led this project as the senior designer responsible for elevating the design and UX of the app that users download today."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "The Emirates app had a strong set of features, but the overall experience felt dated and lacked visual clarity in key task flows. Users could book flights, manage bookings, check in and handle loyalty benefits, but these actions required multiple steps and sometimes inconsistent interface patterns."
+          },
+          {
+            "type": "p",
+            "html": "The core challenge was to refresh the interface so that it felt modern and reliable, while also improving the usability of frequent tasks. This included simplifying flight search and booking, making trip management clear, and streamlining check-in and boarding pass access. It was also important to support a wide variety of user needs, from first-time travelers to experienced flyers."
+          },
+          {
+            "type": "p",
+            "html": "Users needed a design that felt familiar yet elevated, an interface that anticipates common travel tasks and makes them feel effortless on both iOS and Android."
+          }
+        ],
+        "image": "/images/projects/emirates-app-ui-ux-design/section-1.webp",
+        "imageSide": "right"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "I redesigned the app around a few key principles: clarity, predictability, and task focus. First, I reorganized the home screen so that primary travel tasks such as flight search, upcoming trips, and check-in are easy to find at a glance. I refined the information hierarchy so that contextually essential elements provide clear feedback and visual cues."
+          },
+          {
+            "type": "p",
+            "html": "We updated visual components to follow modern mobile standards while retaining Emirates’ brand character. Iconography, spacing, and typography were refined to create a more polished, consistent system. Interaction patterns were simplified to reduce friction for everyday tasks, such as viewing flight status or accessing a mobile boarding pass."
+          },
+          {
+            "type": "p",
+            "html": "The redesign also improved clarity in travel management by grouping related actions and reducing unnecessary steps. For example, users can now more directly access seat selection, baggage tracking, Skywards account controls, and digital boarding passes without navigating through deep menus."
+          }
+        ],
+        "image": "/images/projects/emirates-app-ui-ux-design/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I was the senior designer leading this redesign. I took ownership of the vision and execution of the new interface, including:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Conducting a UX audit of the existing app to identify usability gaps and task pain points.",
+              "Defining a clearer information architecture with predictable travel task flows.",
+              "Designing high-fidelity UI screens and interaction states for core experiences such as flight search, trip overview, check-in, and boarding pass access.",
+              "Creating and documenting visual guidelines to ensure consistency across platforms.",
+              "Partnering with engineers and product owners to align design decisions with technical feasibility and performance needs."
+            ]
+          },
+          {
+            "type": "p",
+            "html": "My role required balancing strong strategic thinking with detailed execution to create a cohesive and modern experience while respecting Emirates’ global brand presence."
+          }
+        ],
+        "image": "/images/projects/emirates-app-ui-ux-design/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-01.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-02.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-03.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-04.webp",
+          "width": 389,
+          "height": 791
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-05.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-06.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-07.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-08.webp",
+          "width": 389,
+          "height": 791
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-09.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-10.webp",
+          "width": 389,
+          "height": 791
+        },
+        {
+          "src": "/images/projects/emirates-app-ui-ux-design/gallery-11.webp",
+          "width": 389,
+          "height": 791
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "buildog-branding-corporate-identity",
+    "title": "Buildog Branding & Corporate Identity",
+    "year": "2023",
+    "cover": "/images/projects/buildog-branding-corporate-identity/cover.webp",
+    "headline": "Buildog Branding &amp; Corporate Identity",
+    "intro": [
+      {
+        "type": "p",
+        "html": "Buildog is an industrial architecture studio defined by strength, precision, and structural clarity. This project focused on developing a strategic brand identity that could clearly express those values while supporting long-term growth across digital and physical environments."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "The main challenge was to define a brand that felt robust and architectural without relying on visual clichés commonly associated with industrial design. Buildog needed a precise positioning and a visual language that could communicate confidence, discipline, and professionalism, while remaining flexible enough to adapt to different contexts and scales."
+          }
+        ],
+        "image": "/images/projects/buildog-branding-corporate-identity/section-1.webp",
+        "imageSide": "right"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "The brand strategy centered on structure, balance, and intentional restraint. The identity system was designed around geometric construction and symmetry, using form and proportion to convey strength rather than ornamentation. This approach allowed the logo and visual language to feel purposeful, timeless, and aligned with architectural thinking, while providing a solid foundation for future applications."
+          }
+        ],
+        "image": "/images/projects/buildog-branding-corporate-identity/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I was responsible for defining the brand direction and translating the studio’s values into a coherent visual system. My role included brand positioning, concept development, and the creation of a flexible identity framework that could be consistently applied across touchpoints, ensuring clarity, longevity, and scalability."
+          }
+        ],
+        "image": "/images/projects/buildog-branding-corporate-identity/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-01.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-02.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-03.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-04.webp",
+          "width": 389,
+          "height": 219
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-05.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-06.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-07.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-08.webp",
+          "width": 389,
+          "height": 219
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-09.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-10.webp",
+          "width": 389,
+          "height": 219
+        },
+        {
+          "src": "/images/projects/buildog-branding-corporate-identity/gallery-11.webp",
+          "width": 389,
+          "height": 219
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "goal-app-ui-ux-design",
+    "title": "GOAL App UI/UX Design",
+    "year": "2023",
+    "cover": "/images/projects/goal-app-ui-ux-design/cover.webp",
+    "headline": "GOAL App UI/UX Design",
+    "intro": [
+      {
+        "type": "p",
+        "html": "GOAL is a mobile app designed to bring global soccer news, photos, and video into a single, easy-to-navigate experience. As a lifelong soccer fan, this project was especially meaningful to me, as it allowed me to work at the intersection of product design and a sport I have followed closely for years. The goal was to create an app that feels fast, intuitive, and engaging for fans who consume soccer content daily."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "Soccer content moves fast and comes in high volume. The main challenge was organizing large amounts of constantly updated news, media, and match-related content into an interface that felt clear rather than overwhelming. The app needed to support a range of browsing behaviors, from casual scrolling to focused reading, while keeping photos and video central to the experience."
+          },
+          {
+            "type": "p",
+            "html": "Another key challenge was usability across a wide age range. The interface had to feel familiar and approachable for younger users without alienating older fans who may be less comfortable navigating complex mobile apps."
+          }
+        ]
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "The solution focused on clarity, consistency, and ease of use. I designed a simple, predictable navigation system, supported by consistent iconography and visual patterns throughout the app. Content categories were clearly defined to help users quickly understand where they are and what type of content they are browsing."
+          },
+          {
+            "type": "p",
+            "html": "We reduced unnecessary friction in key flows by removing redundant confirmations and simplifying account-related interactions. Usability testing across different age groups validated that users could navigate the app confidently with minimal guidance. The result was an experience that feels intuitive, media-first, and easy to return to on a daily basis."
+          }
+        ],
+        "image": "/images/projects/goal-app-ui-ux-design/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I worked closely with the <strong>Performing Gaming</strong> team on UX and UI design, focusing on information architecture, interaction clarity, and visual consistency. I contributed to defining how content was structured, how users navigate between sections, and how design patterns could scale as the app continued to grow."
+          },
+          {
+            "type": "p",
+            "html": "My personal passion for soccer influenced many of these decisions. I approached the design from a fan’s perspective, thinking about how I naturally look for news, highlights, and updates during and between matches. This helped ground design decisions in real usage behavior rather than assumptions."
+          }
+        ],
+        "image": "/images/projects/goal-app-ui-ux-design/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-01.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-02.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-03.webp",
+          "width": 389,
+          "height": 690
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-04.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-05.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-06.webp",
+          "width": 389,
+          "height": 690
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-07.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/goal-app-ui-ux-design/gallery-08.webp",
+          "width": 389,
+          "height": 690
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "kraken-illustration-rebranding",
+    "title": "Kraken Illustration Rebranding",
+    "year": "2023",
+    "cover": "/images/projects/kraken-illustration-rebranding/cover.webp",
+    "headline": "Kraken Illustration Rebranding",
+    "intro": [
+      {
+        "type": "p",
+        "html": "I have collaborated with Kraken for a few years and have developed design work I am proud of, which is valuable to share. One of these designs is the rebranding illustrations."
+      },
+      {
+        "type": "p",
+        "html": "In the dynamic world of cryptocurrencies, few names carry the weight and power of Kraken, the world's largest Bitcoin exchange. As Kraken undertakes a journey of rebranding and transformation, it's essential to remember that this process isn't limited to just logos and slogans; it's a full-scale transformation of identity – including a series of illustrations for the rebranding of Kraken."
+      },
+      {
+        "type": "p",
+        "html": "Before we dive into the world of illustrations, let's take a quick look at what Kraken represents. Established in 2011, Kraken has evolved to become a cryptocurrency juggernaut, offering a platform for trading and investing in digital assets. Known for its commitment to security and transparency, it's only fitting that the rebranding process reflects these values."
+      }
+    ],
+    "sections": [],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-01.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-02.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-03.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-04.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-05.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-06.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-07.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-08.webp",
+          "width": 389,
+          "height": 389
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-09.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-10.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-11.webp",
+          "width": 389,
+          "height": 389
+        },
+        {
+          "src": "/images/projects/kraken-illustration-rebranding/gallery-12.webp",
+          "width": 389,
+          "height": 389
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "ac-milan-ios-app",
+    "title": "AC Milan iOS App",
+    "year": "2023",
+    "cover": "/images/projects/ac-milan-ios-app/cover.webp",
+    "headline": "AC Milan iOS App",
+    "intro": [
+      {
+        "type": "p",
+        "html": "<strong>AC Milan’s</strong> official iOS app serves as the mobile hub for fans to stay connected to the Rossoneri world, with live match updates, detailed player profiles, exclusive multimedia content, and club news. This project reimagines the app’s design to improve clarity, consistency, and engagement while honoring the emotional connection fans have with the club’s identity."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "The official AC Milan app has a rich set of features, including news, live match coverage, statistics, push notifications, photos, videos, ticketing options, and player profiles, but its breadth created complexity in navigation and visual hierarchy. Users could easily get lost among sections such as match updates, multimedia feeds, and interactive elements (e.g., MVP voting)."
+          },
+          {
+            "type": "p",
+            "html": "Our goal was to simplify and unify the experience without diminishing the <em>platform's full-featured nature, reducing cognitive load and improving findability for key</em> actions like live match updates and club content."
+          }
+        ],
+        "image": "/images/projects/ac-milan-ios-app/section-1.webp",
+        "imageSide": "right"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "To address the complexity, I focused on <strong>information architecture, visual hierarchy, and consistency</strong>:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Navigation Simplification:</strong> Redesigned the bottom navigation and section flows so key experiences like <em>Live Match Center</em>, <em>News Feed</em>, and <em>Player Profiles</em> were immediately accessible and predictable.",
+              "<strong>Visual Language:</strong> Established consistent spacing, typographic scale, and iconography rules across screens to improve recognition and reduce cognitive friction.",
+              "<strong>Content Prioritization:</strong> Ordered content blocks based on fan <em>primary tasks</em> — match updates, current news, live scores, and player insights — while still exposing secondary sections like tickets, multimedia, and quizzes.",
+              "<strong>Interactive Elements:</strong> Defined interaction rules — both microcopy and animations — that create fluidity and clarity between feeds, dates, and live events."
+            ]
+          },
+          {
+            "type": "p",
+            "html": "These decisions allowed fans to engage with the app more intuitively, whether they were checking scores during a match or browsing exclusive content."
+          }
+        ],
+        "image": "/images/projects/ac-milan-ios-app/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I led the end-to-end UX research and interface design for this project:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Conducted <strong>user research and task analysis</strong> to understand how fans use the app on matchday vs day-to-day.",
+              "Mapped navigation flows and attack points where users drop off or feel overwhelmed.",
+              "Designed <strong>low- and high-fidelity wireframes</strong>, iterated on UI details, and consolidated a scalable interface system.",
+              "Created a <strong>custom icon set and typographic rules</strong> tailored to the AC Milan identity and iOS standards.",
+              "Collaborated with engineers to balance design intent with performance requirements."
+            ]
+          },
+          {
+            "type": "p",
+            "html": "My role combined strategic UX thinking with detailed execution to make the app both understandable and delightful."
+          }
+        ],
+        "image": "/images/projects/ac-milan-ios-app/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-01.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-02.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-03.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-04.webp",
+          "width": 389,
+          "height": 85
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-05.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-06.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-07.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-08.webp",
+          "width": 389,
+          "height": 85
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-09.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-10.webp",
+          "width": 389,
+          "height": 690
+        },
+        {
+          "src": "/images/projects/ac-milan-ios-app/gallery-11.webp",
+          "width": 389,
+          "height": 690
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
+    "slug": "tokentribe-crypto-exchange",
+    "title": "TokenTribe Crypto Exchange",
+    "year": "2021",
+    "cover": "/images/projects/tokentribe-crypto-exchange/cover.webp",
+    "headline": "TokenTribe Crypto Exchange",
+    "intro": [
+      {
+        "type": "p",
+        "html": "<strong>TokenTribe</strong> is a mobile cryptocurrency exchange concept designed to help users <strong>trade, manage assets, and monitor market movements</strong> within a secure, intuitive environment. Inspired by established platforms like Kraken and Coinbase, this design exploration focuses on making crypto trading more approachable for both beginners and experienced traders through clear information architecture and visual clarity."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "Crypto trading apps often overwhelm users with dense data, complex order types, and inconsistent interfaces, intimidating beginners and slowing down advanced traders. The core challenge for TokenTribe was to <strong>present market data, trading workflows, and portfolio management in ways that feel intuitive, transparent, and trustworthy</strong>, while maintaining the depth needed for active traders."
+          },
+          {
+            "type": "p",
+            "html": "Users needed:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Quick access to real-time market prices and charts",
+              "Clear entry points for placing orders (market, limit, stop-loss)",
+              "A secure and understandable onboarding experience",
+              "Simplified portfolio and transaction views"
+            ]
+          },
+          {
+            "type": "p",
+            "html": "These requirements drove the design toward cleaner hierarchies and step-by-step flows that reduce cognitive load and build user confidence when interacting with complex financial information."
+          }
+        ],
+        "image": "/images/projects/tokentribe-crypto-exchange/section-1.webp",
+        "imageSide": "right"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "To address these challenges, the TokenTribe design prioritized clarity through structured information design and modular interface systems:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Streamlined Navigation:</strong> I organized core trading functions (Market, Trade, Wallet, Alerts) into a predictable bottom navigation bar so users could move fluidly between key areas without confusion.",
+              "<strong>Visual Hierarchy for Data:</strong> Price charts, market tickers, and order book data were visually separated using typography scale, spacing, and color accents to make critical information easy to scan.",
+              "<strong>Simplified Trading Workflows:</strong> Form flows for placing orders were broken into clear, progressive steps with contextual guidance andfield validations to reduce friction and errors.",
+              "<strong>Portfolio Transparency:</strong> Users can view holdings, performance, and transaction history in dedicated screens designed with clear labels, grouping related stats for easy comparison."
+            ]
+          },
+          {
+            "type": "p",
+            "html": "These decisions aimed to balance <strong>advanced functionality</strong> with <strong>visual simplicity</strong>, giving users power without chaos."
+          }
+        ],
+        "image": "/images/projects/tokentribe-crypto-exchange/section-2.mp4",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I led the UX research and interface design for TokenTribe, shaping the product from concept through high-fidelity mockups:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Conducted <strong>competitive analysis</strong> of leading crypto exchanges to identify best practices and pain points.",
+              "Defined <strong>user flows</strong> and wireframes to map core tasks like trading execution and portfolio tracking.",
+              "Designed a <strong>cohesive UI system</strong> with clear typography, iconography, and color semantics appropriate for financial contexts.",
+              "Iterated on <strong>interactive components</strong> that support both novice and power users without compromising clarity."
+            ]
+          },
+          {
+            "type": "p",
+            "html": "My role combined <strong>strategic UX thinking</strong> with disciplined visual design to produce a concept that is both functional and approachable."
+          }
+        ],
+        "image": "/images/projects/tokentribe-crypto-exchange/section-3.mp4",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-01.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-02.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-03.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-04.webp",
+          "width": 389,
+          "height": 530
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-05.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-06.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-07.webp",
+          "width": 389,
+          "height": 530
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-08.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-09.webp",
+          "width": 389,
+          "height": 530
+        },
+        {
+          "src": "/images/projects/tokentribe-crypto-exchange/gallery-10.webp",
+          "width": 389,
+          "height": 530
+        }
+      ]
+    ],
+    "wide": [
+      "/images/projects/tokentribe-crypto-exchange/wide-1.webp"
+    ]
+  },
+  {
+    "slug": "national-bank-of-abu-dhabi",
+    "title": "National Bank of Abu Dhabi",
+    "year": "2018",
+    "cover": "/images/projects/national-bank-of-abu-dhabi/cover.webp",
+    "headline": "National Bank of Abu Dhabi",
+    "intro": [
+      {
+        "type": "p",
+        "html": "<strong>National Bank of Abu Dhabi</strong>, one of the UAE’s largest and most established financial institutions, underwent a significant transformation after its merger and became part of a leading global banking network. As part of this transition, I redesigned the NBAD mobile banking app for iPhone to modernize its interface and improve usability. The app supports key banking activities such as secure login, account management, transfers and payments, bill settlement, and branch or ATM location services."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "The original NBAD app had functional breadth but needed a modern user experience and a cleaner design language that aligned with users' expectations on newer iOS platforms. At the time, iOS design principles were rapidly evolving, and users were expecting simpler interactions, stronger visual clarity, and more intuitive flows."
+          },
+          {
+            "type": "p",
+            "html": "The challenge was to create a mobile experience that felt current and useful for retail banking customers. This included easy access to everyday banking tasks, a secure login method, a personalized home screen, tools to find branches and ATMs, and frictionless transaction flows. I needed to refresh the design while keeping it familiar and trustworthy for existing customers."
+          }
+        ],
+        "image": "/images/projects/national-bank-of-abu-dhabi/section-1.webp",
+        "imageSide": "right"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "I redesigned the iPhone interface from the ground up to embrace the emerging iOS aesthetic and platform conventions at the time. I created a visual and interaction system that prioritized clarity and predictability, while improving usability for common banking tasks. Biometric login was introduced to allow users to access their accounts with fingerprint authentication, saving time and improving security."
+          },
+          {
+            "type": "p",
+            "html": "The home screen was personalized so that users could see the information that mattered most to them right away. I also reorganized flows for managing transactions, transferring funds, and paying bills so users could complete these tasks with fewer taps. Visual elements, spacing, and typography were refined to make the app feel modern and consistent throughout."
+          }
+        ],
+        "image": "/images/projects/national-bank-of-abu-dhabi/section-2.webp",
+        "imageSide": "left"
+      },
+      {
+        "heading": "My Role",
+        "body": [
+          {
+            "type": "p",
+            "html": "I led the mobile design for the NBAD app as the senior UX and UI designer. My responsibilities included:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Defining the redesign vision and UX strategy for core app experiences",
+              "Creating interface designs that matched contemporary iOS standards and user expectations",
+              "Improving usability across account access, transactions, payments, and service features",
+              "Introducing biometric login and personalized home screen elements",
+              "Balancing brand trust with modern mobile patterns"
+            ]
+          },
+          {
+            "type": "p",
+            "html": "The redesign effort helped extend NBAD’s digital presence and provided a strong foundation for user engagement on mobile."
+          }
+        ],
+        "image": "/images/projects/national-bank-of-abu-dhabi/section-3.webp",
+        "imageSide": "right"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-01.webp",
+          "width": 389,
+          "height": 632
+        },
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-02.webp",
+          "width": 389,
+          "height": 632
+        },
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-03.webp",
+          "width": 389,
+          "height": 632
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-04.webp",
+          "width": 389,
+          "height": 632
+        },
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-05.webp",
+          "width": 389,
+          "height": 632
+        },
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-06.webp",
+          "width": 389,
+          "height": 632
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-07.webp",
+          "width": 389,
+          "height": 632
+        },
+        {
+          "src": "/images/projects/national-bank-of-abu-dhabi/gallery-08.webp",
+          "width": 389,
+          "height": 632
+        }
+      ]
+    ],
+    "wide": []
+  }
+]

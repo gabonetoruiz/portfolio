@@ -1,0 +1,28 @@
+import { Link, useNavigate } from 'react-router-dom';
+import { openCover, prefersReducedMotion } from '../motion/openCover.js';
+import Reveal from './Reveal.jsx';
+
+export default function ProjectCard({ project, className = '', eager = false }) {
+  const navigate = useNavigate();
+  const to = `/work/${project.slug}`;
+
+  const onClick = (e) => {
+    // Cmd/Ctrl+clic y similares siguen abriendo en otra pestaña.
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (prefersReducedMotion()) return;
+    e.preventDefault();
+    openCover(e.currentTarget.querySelector('img'), () => navigate(to));
+  };
+
+  return (
+    <Reveal className={className}>
+      <Link to={to} className="card" onClick={onClick}>
+        <img src={project.cover} alt={project.title} width="1200" height="1200" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+        <span className="card-meta">
+          <span>{project.title}</span>
+          <span className="muted">{project.year}</span>
+        </span>
+      </Link>
+    </Reveal>
+  );
+}

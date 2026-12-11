@@ -1,0 +1,9 @@
+node_modules
+dist
+# Archivos originales sin comprimir (copia de respaldo)
+originals
+.DS_Store
+.env*
+# Capturas y caché de herramientas de diseño
+.impeccable
+.claude
