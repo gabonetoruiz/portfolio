@@ -11,12 +11,16 @@ import Contact from './pages/Contact.jsx';
 import NotFound from './pages/NotFound.jsx';
 import projects from './data/projects.json';
 import { getMeta } from './data/seo.js';
+import { scrollToY, startSmooth } from './motion/smooth.js';
 
 export default function App() {
   const { pathname } = useLocation();
 
+  useEffect(() => { startSmooth(); }, []);
+
   useEffect(() => {
     window.scrollTo(0, 0);
+    scrollToY(0, { immediate: true });
 
     const { title, description } = getMeta(pathname, projects);
     document.title = title;

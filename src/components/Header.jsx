@@ -10,8 +10,11 @@ export default function Header() {
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
   const links = useRef(null);
+  const dockLinks = useRef(null);
+  const showDock = hidden && !open;
 
   useEffect(() => navPill(links.current), []);
+  useEffect(() => navPill(dockLinks.current), []);
 
   useEffect(() => {
     let last = window.scrollY;
@@ -44,6 +47,7 @@ export default function Header() {
   }, [open]);
 
   return (
+    <>
     <header className={`header ${hidden && !open ? 'is-hidden' : ''}`}>
       <div className={`navbar ${open ? 'is-open' : ''}`}>
         <div className="navbar-top">
@@ -78,5 +82,16 @@ export default function Header() {
         </div>
       </div>
     </header>
+    {/* Menú flotante: aparece cuando el header se oculta al bajar, para no perder la navegación */}
+    <div className={`dock ${showDock ? 'is-visible' : ''}`} inert={!showDock}>
+      <Link to="/" className="dock-brand" aria-label="Home"><Logo /></Link>
+      <nav ref={dockLinks} className="dock-links" aria-label="Quick menu">
+        {nav.map((item) => (
+          <Link key={item.to} to={item.to}>{item.label}</Link>
+        ))}
+        <Link to="/contact" className="dock-cta">Start a project</Link>
+      </nav>
+    </div>
+    </>
   );
 }

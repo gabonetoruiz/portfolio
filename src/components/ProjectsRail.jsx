@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import ProjectCard from './ProjectCard.jsx';
 import { loadGsap } from '../motion/lib.js';
+import { scrollToY } from '../motion/smooth.js';
 
 // En escritorio el banner y las tarjetas quedan fijos mientras las tarjetas se desplazan en horizontal,
 // una por una, con el mismo ritmo que el scroll. La primera tarjeta empieza en el margen
@@ -28,7 +29,7 @@ export default function ProjectsRail({ projects, children }) {
             start: 'center center',
             end: () => `+=${distance()}`,
             pin: true,
-            scrub: 0.6, // el recorrido sigue al scroll con un poco de inercia
+            scrub: true, // la inercia ya la da el scroll suave (Lenis)
             invalidateOnRefresh: true,
             refreshPriority: 1, // se calcula antes que los efectos de más abajo
           },
@@ -56,7 +57,7 @@ export default function ProjectsRail({ projects, children }) {
     // Posición natural de la tarjeta dentro de la fila (la resta cancela el desplazamiento actual).
     const naturalLeft = card.getBoundingClientRect().left - rail.current.getBoundingClientRect().left;
     const progress = Math.min(1, Math.max(0, (naturalLeft - 40) / distance));
-    window.scrollTo({ top: st.start + progress * (st.end - st.start), behavior: 'instant' });
+    scrollToY(st.start + progress * (st.end - st.start), { immediate: true });
   };
 
   return (

@@ -7,3 +7,6 @@ originals
 # Capturas y caché de herramientas de diseño
 .impeccable
 .claude
+
+# Archivos fuente que se pasan para pruebas (no van al repo público)
+gabriel-assets

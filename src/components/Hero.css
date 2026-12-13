@@ -1,0 +1,28 @@
+/* Fondo */
+.hero-stage { position: absolute; inset: 0; overflow: hidden; background-size: cover; background-position: center; }
+.hero-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; }
+.hero-canvas.is-ready { opacity: 1; }
+
+/* Nombre: empieza al 30 % del alto y mide el 40 % */
+.hero-name { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%; pointer-events: none; }
+.hero-name img { width: auto; height: clamp(170px, min(40svh, 46vw), 420px); }
+.hero-name-base { opacity: .42; }
+.hero-name-letters { mix-blend-mode: overlay; }
+/* El * en el cian del desfase, con sombra dura tipo cómic para que se lea sobre rojo y azul */
+.hero-name-star img { font-size: clamp(170px, min(40svh, 46vw), 420px); filter: drop-shadow(.022em .022em 0 #070a45); }
+
+/* Retrato, anclado abajo y casi hasta la barra */
+.hero-portrait { position: absolute; left: 50%; bottom: 0; translate: -50% 0; aspect-ratio: 1597 / 1434; height: min(calc(100svh - 112px), 135vw); pointer-events: none; }
+.hero-portrait svg { position: absolute; }
+.hero-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gp-red { filter: url(#gp-red); transform: translateX(-4px); }
+.gp-cyan { filter: url(#gp-cyan); transform: translateX(4px); }
+.gp-slice { visibility: hidden; }
+/* Zona de hover con la forma de la silueta */
+.gp-hit { position: absolute; inset: 0; pointer-events: auto; clip-path: polygon(33% 2%, 62% 0%, 71% 22%, 72% 45%, 68% 52%, 66% 62%, 92% 82%, 100% 100%, 0% 100%, 8% 82%, 34% 62%, 30% 50%, 27% 40%, 29% 16%); }
+
+/* En vertical el retrato ocupa la mitad baja: el nombre sube para que se lea */
+@media (orientation: portrait) {
+  .hero-name { top: 31%; }
+  .hero-portrait { height: min(80svh, 135vw); }
+}

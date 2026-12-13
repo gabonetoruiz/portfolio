@@ -7,13 +7,14 @@ import Logo from './Logo.jsx';
 function LocalTime() {
   const [now, setNow] = useState(() => new Date());
   useEffect(() => {
-    const id = setInterval(() => setNow(new Date()), 1000);
+    const id = setInterval(() => setNow(new Date()), 10000);
     return () => clearInterval(id);
   }, []);
   return (
     <p className="local-time">
-      My local time <span className="rule" />
-      {now.toLocaleTimeString('en-US', { timeZone: site.timeZone })}
+      <span className="local-time-label">Local time</span>
+      <span className="rule" aria-hidden="true" />
+      <time>{now.toLocaleTimeString('en-US', { timeZone: site.timeZone, hour: '2-digit', minute: '2-digit' })}</time>
     </p>
   );
 }

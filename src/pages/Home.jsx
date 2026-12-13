@@ -4,7 +4,7 @@ import { staggerIn } from '../motion/stagger.js';
 import { aboutSnap } from '../motion/aboutSnap.js';
 import { clients, homeAbout, quote, site, testimonials } from '../data/site.js';
 import ArrowButton from '../components/ArrowButton.jsx';
-import HeroVideo from '../components/HeroVideo.jsx';
+import Hero from '../components/Hero.jsx';
 import LogoMarquee from '../components/LogoMarquee.jsx';
 import Marquee from '../components/Marquee.jsx';
 import ProjectsRail from '../components/ProjectsRail.jsx';
@@ -17,29 +17,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero">
-        <h1 className="sr-only">Gabriel Ruiz, {site.headerTagline}</h1>
-        <Marquee className="hero-name" duration={60} gap={10} repeat={1}>
-          <img src="/images/name.svg" alt="" width="3079" height="360" />
-        </Marquee>
-        <HeroVideo />
-        <a
-          className="scroll-down"
-          href="#about"
-          onClick={(e) => {
-            e.preventDefault();
-            window.scrollTo({ top: window.innerHeight, behavior: 'smooth' });
-            document.getElementById('about').focus({ preventScroll: true });
-          }}
-        >
-          {/* Recuadro y flecha en un mismo SVG, con el grosor del trazo de la tipografía */}
-          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2.1" aria-hidden="true">
-            <rect x="1.05" y="1.05" width="19.9" height="19.9" rx="4" />
-            <path d="M11 5.5v10.5M6.5 11.5 11 16l4.5-4.5" />
-          </svg>
-          Scroll Down
-        </a>
-      </section>
+      <Hero />
 
       <section ref={about} className="intro" id="about" tabIndex={-1}>
         <div className="container intro-grid">

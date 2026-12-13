@@ -110,8 +110,6 @@ a, button, .arrow-button { font-family: var(--mono); }
 
 /* Hero */
 .hero { position: sticky; top: 0; height: 100vh; height: 100svh; background: var(--hero); overflow: hidden; isolation: isolate; }
-.hero-name { position: absolute; top: 200px; left: 0; right: 0; z-index: 1; }
-.hero-video { position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: luminosity; }
 .scroll-down { position: absolute; z-index: 3; left: 50%; translate: -50% 0; bottom: 32px; display: flex; align-items: center; gap: 12px; height: 48px; padding-inline: 16px 22px; background: var(--white); border-radius: 12px; font-size: 16px; font-weight: 600; white-space: nowrap; box-shadow: 0 8px 24px rgb(0 0 0 / .22); }
 
 /* About en la home: sube por encima del hero */
@@ -171,11 +169,13 @@ a, button, .arrow-button { font-family: var(--mono); }
 .person img { width: 48px; height: 48px; object-fit: cover; border-radius: 8px; filter: grayscale(1); }
 
 /* Footer */
-.footer { position: relative; z-index: 2; background: var(--white); padding-block: 60px 40px; }
+.footer { position: relative; z-index: 0; background: var(--white); padding-block: 60px 40px; }
+main { position: relative; z-index: 1; background: var(--white); }
 .footer-grid { display: grid; gap: 32px; }
 .footer-cta { display: inline-flex; align-items: center; min-height: 44px; gap: 12px; font-size: 24px; font-weight: 500; margin-bottom: 16px; }
-.local-time { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
-.rule { width: 67px; height: 2px; background: #aaa; }
+.local-time { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 24px; font-size: clamp(36px, 11vw, 56px); line-height: 1.1; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.local-time-label { color: #767676; }
+.rule { width: clamp(32px, 6vw, 64px); height: 2px; background: #aaa; }
 .footer-contact a { display: flex; align-items: center; min-height: 44px; }
 .footer-contact { display: flex; flex-direction: column; align-items: flex-start; margin-top: 24px; }
 .footer-links { display: grid; gap: 12px; align-content: start; }
@@ -272,6 +272,7 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .testimonials-left { position: sticky; top: 120px; min-height: min(480px, 70vh); justify-content: space-between; }
 
   .footer { padding-block: 80px; }
+  .local-time { font-size: clamp(44px, 5vw, 72px); }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
   .footer-cta { font-size: 28px; }
   .footer-links { padding-top: 60px; gap: 16px; }
@@ -303,7 +304,25 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .footer-links { grid-template-columns: repeat(3, 1fr); }
 }
 
+/* Menú flotante inferior: solo escritorio y tablet */
+.dock { display: none; }
+@media (min-width: 810px) {
+  .dock { position: fixed; z-index: 20; bottom: 24px; left: 50%; display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 6px; background: var(--black); color: var(--white); border-radius: 14px; pointer-events: auto; translate: -50% 24px; opacity: 0; visibility: hidden; transition: translate .45s var(--ease-out), opacity .3s, visibility 0s .45s; }
+  .dock.is-visible { translate: -50% 0; opacity: 1; visibility: visible; transition: translate .45s var(--ease-out), opacity .3s, visibility 0s; }
+  .dock-brand { display: grid; place-items: center; width: 44px; height: 44px; }
+  .dock-links { position: relative; display: flex; align-items: center; gap: 4px; font-size: 14px; }
+  .dock-links a { position: relative; display: flex; align-items: center; min-height: 44px; padding-inline: 14px; }
+  .dock-links .dock-cta { margin-left: 8px; padding-inline: 16px; background: var(--white); color: var(--black); border-radius: 8px; font-weight: 600; min-height: 40px; }
+  .dock-links .dock-cta:hover { background: var(--hero); color: var(--white); }
+  .dock :focus-visible { outline-color: var(--white); }
+}
+@media (min-width: 810px) and (min-height: 640px) and (prefers-reduced-motion: no-preference) {
+  /* El footer queda fijo abajo y se descubre cuando el contenido termina de subir */
+  .footer { position: sticky; bottom: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .dock { transition: opacity .2s; translate: -50% 0; }
   .marquee-track { animation: none; }
   .reveal { opacity: 1; scale: 1; transition: none; }
   .header { transition: none; }
