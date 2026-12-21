@@ -316,10 +316,19 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .dock.is-visible { translate: -50% 0; opacity: 1; visibility: visible; transition: translate .45s var(--ease-out), opacity .3s, visibility 0s; }
   .dock-brand { display: grid; place-items: center; width: 44px; height: 44px; }
   .dock-links { position: relative; display: flex; align-items: center; gap: 4px; font-size: 14px; }
-  .dock-links a { position: relative; display: flex; align-items: center; min-height: 44px; padding-inline: 14px; }
+  .dock-links a { position: relative; display: flex; align-items: center; min-height: 44px; padding-inline: 14px; white-space: nowrap; }
   .dock-links .dock-cta { margin-left: 8px; padding-inline: 16px; background: var(--white); color: var(--black); border-radius: 8px; font-weight: 600; min-height: 40px; }
   .dock-links .dock-cta:hover { background: var(--hero); color: var(--white); }
   .dock :focus-visible { outline-color: var(--white); }
+}
+/* En tablet el menú es más compacto para que el botón quepa en una línea */
+@media (min-width: 810px) and (max-width: 1000px) {
+  .dock { gap: 4px; }
+  .dock-links { gap: 0; }
+  .dock-links a { padding-inline: 10px; }
+  .dock-links .dock-cta { margin-left: 4px; padding-inline: 14px; }
+  /* Deja libre la franja donde queda el menú, para que no tape el copyright */
+  .footer { padding-bottom: 96px; }
 }
 @media (min-width: 810px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
   /* El footer queda fijo abajo y se descubre cuando el contenido termina de subir */
