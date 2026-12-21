@@ -2,7 +2,13 @@
   {
     "slug": "emirates-app-ui-ux-design",
     "title": "Emirates App UI/UX Design",
+    "name": "Emirates",
     "year": "2024",
+    "tags": [
+      "UI/UX Design",
+      "Mobile App",
+      "Redesign"
+    ],
     "cover": "/images/projects/emirates-app-ui-ux-design/cover.webp",
     "headline": "Emirates App UI/UX Design",
     "intro": [
@@ -148,7 +154,13 @@
   {
     "slug": "ac-milan-ios-app",
     "title": "AC Milan iOS App",
+    "name": "AC Milan",
     "year": "2023",
+    "tags": [
+      "UI/UX Design",
+      "iOS App",
+      "Redesign"
+    ],
     "cover": "/images/projects/ac-milan-ios-app/cover.webp",
     "headline": "AC Milan iOS App",
     "intro": [
@@ -291,7 +303,13 @@
   {
     "slug": "goal-app-ui-ux-design",
     "title": "GOAL App UI/UX Design",
+    "name": "GOAL",
     "year": "2023",
+    "tags": [
+      "UI/UX Design",
+      "Mobile App",
+      "Sports Media"
+    ],
     "cover": "/images/projects/goal-app-ui-ux-design/cover.webp",
     "headline": "GOAL App UI/UX Design",
     "intro": [
@@ -398,7 +416,13 @@
   {
     "slug": "tokentribe-crypto-exchange",
     "title": "TokenTribe Crypto Exchange",
+    "name": "TokenTribe",
     "year": "2021",
+    "tags": [
+      "UI/UX Design",
+      "Mobile App",
+      "Crypto"
+    ],
     "cover": "/images/projects/tokentribe-crypto-exchange/cover.webp",
     "headline": "TokenTribe Crypto Exchange",
     "intro": [
@@ -550,7 +574,13 @@
   {
     "slug": "national-bank-of-abu-dhabi",
     "title": "National Bank of Abu Dhabi",
+    "name": "National Bank of Abu Dhabi",
     "year": "2018",
+    "tags": [
+      "UI/UX Design",
+      "iOS App",
+      "Banking"
+    ],
     "cover": "/images/projects/national-bank-of-abu-dhabi/cover.webp",
     "headline": "National Bank of Abu Dhabi",
     "intro": [
@@ -669,7 +699,13 @@
   {
     "slug": "buildog-branding-corporate-identity",
     "title": "Buildog Branding & Corporate Identity",
+    "name": "Buildog",
     "year": "2023",
+    "tags": [
+      "Branding",
+      "Visual Identity",
+      "Corporate Identity"
+    ],
     "cover": "/images/projects/buildog-branding-corporate-identity/cover.webp",
     "headline": "Buildog Branding &amp; Corporate Identity",
     "intro": [
@@ -781,7 +817,13 @@
   {
     "slug": "kraken-illustration-rebranding",
     "title": "Kraken Illustration Rebranding",
+    "name": "Kraken",
     "year": "2023",
+    "tags": [
+      "Illustration",
+      "Rebranding",
+      "Crypto"
+    ],
     "cover": "/images/projects/kraken-illustration-rebranding/cover.webp",
     "headline": "Kraken Illustration Rebranding",
     "intro": [
@@ -872,7 +914,13 @@
   {
     "slug": "logofolio",
     "title": "Logofolio",
+    "name": "Logofolio",
     "year": "2025",
+    "tags": [
+      "Logo Design",
+      "Visual Identity",
+      "Branding"
+    ],
     "cover": "/images/projects/logofolio/cover.webp",
     "headline": "Logofolio",
     "subtitle": "Unlocking Brand Potential with Creative Solutions",

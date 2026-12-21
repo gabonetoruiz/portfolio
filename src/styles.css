@@ -195,7 +195,15 @@ a.arrow-button:active { scale: .97; }
 a.arrow-button:hover { background: var(--black); color: var(--white); }
 
 /* /work */
-.work-grid { display: grid; gap: 24px; width: min(1040px, 100% - 2 * var(--gutter)); margin-inline: auto; }
+/* Frase de apertura centrada y cuadrícula uniforme de tarjetas */
+.work-intro { max-width: 22em; margin: 0 auto clamp(40px, 6vw, 72px); text-align: center; text-wrap: balance; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; font-weight: 600; letter-spacing: -.02em; }
+.work-grid { display: grid; gap: 40px 24px; }
+@media (min-width: 600px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .work-grid { grid-template-columns: repeat(3, 1fr); gap: 56px 24px; } }
+.card-detailed .card-meta { border-bottom: 0; padding-block: 16px 4px; font-size: 18px; font-weight: 600; }
+/* El año conserva el peso y tamaño de siempre; los servicios van en mono */
+.card-detailed .card-meta .muted { font-weight: 400; font-size: 16px; }
+.card-tags { display: block; font-family: var(--mono); font-size: 14px; line-height: 1.6; color: var(--muted); text-wrap: pretty; }
 
 /* Proyecto */
 .project .display { margin-bottom: 48px; }
@@ -283,9 +291,6 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .footer-links { gap: 16px; }
   .footer-links .arrow-button { font-size: 20px; }
 
-  .work-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .work-grid .is-featured { grid-column: span 2; }
-  .work-grid .is-side { align-self: center; }
 
   .project-subtitle { font-size: 37px; }
   .split { grid-template-columns: 1fr 1fr; gap: 48px; }

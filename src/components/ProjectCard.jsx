@@ -4,7 +4,8 @@ import { cardHover, resetCard } from '../motion/cardHover.js';
 import { openCover, prefersReducedMotion } from '../motion/openCover.js';
 import Reveal from './Reveal.jsx';
 
-export default function ProjectCard({ project, className = '', eager = false }) {
+// `detailed` (página Work): usa el nombre corto y suma debajo los servicios del proyecto.
+export default function ProjectCard({ project, className = '', eager = false, detailed = false }) {
   const navigate = useNavigate();
   const to = `/work/${project.slug}`;
   const link = useRef(null);
@@ -22,12 +23,13 @@ export default function ProjectCard({ project, className = '', eager = false }) 
 
   return (
     <Reveal className={className}>
-      <Link ref={link} to={to} className="card" onClick={onClick}>
+      <Link ref={link} to={to} className={`card ${detailed ? 'card-detailed' : ''}`} onClick={onClick}>
         <img src={project.cover} alt={project.title} width="1200" height="1200" loading={eager ? 'eager' : 'lazy'} decoding="async" />
         <span className="card-meta">
-          <span>{project.title}</span>
+          <span>{detailed && project.name ? project.name : project.title}</span>
           <span className="muted">{project.year}</span>
         </span>
+        {detailed && project.tags && <span className="card-tags">{project.tags.join(' / ')}</span>}
       </Link>
     </Reveal>
   );

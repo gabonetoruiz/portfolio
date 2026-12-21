@@ -39,6 +39,9 @@ export const homeAbout = {
   company: 'Previously at Glassdoor',
 };
 
+// Frase que abre la página Work (borrador: cámbiala aquí).
+export const workIntro = 'I design product interfaces and brand identities for teams building in AI, SaaS and Web3.';
+
 export const clients = [
   [191, 45], [175, 28], [154, 20], [93, 51], [91, 40],
   [93, 41], [163, 40], [61, 61], [89, 61], [127, 51],
