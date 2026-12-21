@@ -39,7 +39,9 @@
           }
         ],
         "image": "/images/projects/emirates-app-ui-ux-design/section-1.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 768
       },
       {
         "heading": "Solution",
@@ -58,7 +60,9 @@
           }
         ],
         "image": "/images/projects/emirates-app-ui-ux-design/section-2.webp",
-        "imageSide": "left"
+        "imageSide": "left",
+        "imageWidth": 1176,
+        "imageHeight": 784
       },
       {
         "heading": "My Role",
@@ -83,7 +87,9 @@
           }
         ],
         "image": "/images/projects/emirates-app-ui-ux-design/section-3.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 784
       }
     ],
     "gallery": [
@@ -183,7 +189,9 @@
           }
         ],
         "image": "/images/projects/ac-milan-ios-app/section-1.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 755
       },
       {
         "heading": "Solution",
@@ -207,7 +215,9 @@
           }
         ],
         "image": "/images/projects/ac-milan-ios-app/section-2.webp",
-        "imageSide": "left"
+        "imageSide": "left",
+        "imageWidth": 1040,
+        "imageHeight": 668
       },
       {
         "heading": "My Role",
@@ -232,7 +242,9 @@
           }
         ],
         "image": "/images/projects/ac-milan-ios-app/section-3.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 910
       }
     ],
     "gallery": [
@@ -345,7 +357,9 @@
           }
         ],
         "image": "/images/projects/goal-app-ui-ux-design/section-2.webp",
-        "imageSide": "left"
+        "imageSide": "left",
+        "imageWidth": 1176,
+        "imageHeight": 784
       },
       {
         "heading": "My Role",
@@ -360,7 +374,9 @@
           }
         ],
         "image": "/images/projects/goal-app-ui-ux-design/section-3.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 705
       }
     ],
     "gallery": [
@@ -458,7 +474,9 @@
           }
         ],
         "image": "/images/projects/tokentribe-crypto-exchange/section-1.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 705
       },
       {
         "heading": "Solution",
@@ -568,7 +586,11 @@
       ]
     ],
     "wide": [
-      "/images/projects/tokentribe-crypto-exchange/wide-1.webp"
+      {
+        "src": "/images/projects/tokentribe-crypto-exchange/wide-1.webp",
+        "width": 2400,
+        "height": 1456
+      }
     ]
   },
   {
@@ -603,7 +625,9 @@
           }
         ],
         "image": "/images/projects/national-bank-of-abu-dhabi/section-1.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 763
       },
       {
         "heading": "Solution",
@@ -618,7 +642,9 @@
           }
         ],
         "image": "/images/projects/national-bank-of-abu-dhabi/section-2.webp",
-        "imageSide": "left"
+        "imageSide": "left",
+        "imageWidth": 1000,
+        "imageHeight": 700
       },
       {
         "heading": "My Role",
@@ -643,7 +669,9 @@
           }
         ],
         "image": "/images/projects/national-bank-of-abu-dhabi/section-3.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 763
       }
     ],
     "gallery": [
@@ -707,7 +735,7 @@
       "Corporate Identity"
     ],
     "cover": "/images/projects/buildog-branding-corporate-identity/cover.webp",
-    "headline": "Buildog Branding &amp; Corporate Identity",
+    "headline": "Buildog Branding & Corporate Identity",
     "intro": [
       {
         "type": "p",
@@ -724,7 +752,9 @@
           }
         ],
         "image": "/images/projects/buildog-branding-corporate-identity/section-1.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 791
       },
       {
         "heading": "Solution",
@@ -735,7 +765,9 @@
           }
         ],
         "image": "/images/projects/buildog-branding-corporate-identity/section-2.webp",
-        "imageSide": "left"
+        "imageSide": "left",
+        "imageWidth": 1176,
+        "imageHeight": 731
       },
       {
         "heading": "My Role",
@@ -746,7 +778,9 @@
           }
         ],
         "image": "/images/projects/buildog-branding-corporate-identity/section-3.webp",
-        "imageSide": "right"
+        "imageSide": "right",
+        "imageWidth": 1176,
+        "imageHeight": 791
       }
     ],
     "gallery": [
