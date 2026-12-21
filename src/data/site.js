@@ -25,8 +25,6 @@ export const footerLinks = [
   { label: 'About', to: '/about' },
   { label: 'Work', to: '/work' },
   { label: 'Upwork', href: 'https://www.upwork.com/freelancers/ernestruiz2?mp_source=share' },
-  // El botón solo aparece cuando tiene URL. Agrégala en href.
-  { label: 'X', href: '' },
 ];
 
 export const homeAbout = {

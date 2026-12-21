@@ -1,6 +1,6 @@
 # Gabriel Ruiz — Portfolio
 
-Clon en React + Vite de https://gabrielruiz.framer.website/ (capturado el 2026-12-11).
+Portfolio en React + Vite, con animaciones en GSAP y scroll suave con Lenis. Parte de un clon de https://gabrielruiz.framer.website/ (capturado el 2026-12-11).
 
 ## Correr en local
 
@@ -27,11 +27,10 @@ Abre http://localhost:5173
 (no se publican). Al agregar imágenes nuevas, usar WebP con un ancho máximo de ~900 px en galerías,
 1200 px en portadas y secciones, y 2400 px a pantalla completa.
 
-## Pendiente antes de publicar
+## Publicación
 
-- Formulario de contacto: usa Web3Forms. Pega tu access key en `formKey` (`src/data/site.js`). Sin ella, abre un borrador de correo.
-- El botón "X" del footer no tiene URL (tampoco la tenía en Framer).
-- Al publicar, escribir el dominio en `url` (`src/data/site.js`) y cambiar `localhost` por ese dominio en Web3Forms.
+- Se publica en GitHub Pages con cada push a `main` (`.github/workflows/deploy.yml`). Dominio: `gabrielruiz.us` (`public/CNAME` y `url` en `src/data/site.js`).
+- Formulario de contacto: usa Web3Forms con la access key en `formKey` (`src/data/site.js`). El dominio debe estar autorizado en el panel de Web3Forms.
 
 ## SEO
 
