@@ -178,7 +178,7 @@ main { position: relative; z-index: 1; background: var(--white); }
 .footer-name .footer-name-star { position: absolute; top: var(--pad); left: var(--pad); width: calc(100% - 2 * var(--pad)); height: calc(100% - 2 * var(--pad)); }
 .footer-grid { display: grid; gap: 32px; }
 .footer-cta { display: inline-flex; align-items: center; min-height: 44px; gap: 12px; font-size: 24px; font-weight: 500; margin-bottom: 16px; }
-.local-time { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 24px; font-size: clamp(36px, 11vw, 56px); line-height: 1.1; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.local-time { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 24px; font-size: clamp(30px, 8.5vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .local-time-label { color: #767676; }
 .rule { width: clamp(32px, 6vw, 64px); height: 2px; background: #aaa; }
 .footer-contact a { display: flex; align-items: center; min-height: 44px; }
@@ -277,7 +277,7 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .testimonials-left { position: sticky; top: 120px; min-height: min(480px, 70vh); justify-content: space-between; }
 
   .footer { padding-block: 48px 32px; }
-  .local-time { font-size: clamp(44px, 5vw, 72px); }
+  .local-time { font-size: clamp(32px, 3.3vw, 48px); }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
   .footer-cta { font-size: 28px; }
   .footer-links { gap: 16px; }
