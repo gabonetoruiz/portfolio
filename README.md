@@ -21,6 +21,8 @@ Abre http://localhost:5173
 | Colores, tipografía, layout | `src/styles.css` |
 | Imágenes y video | `public/` |
 
+Cada proyecto abre a pantalla completa. Para usar una imagen o video propios, súbelo a `public/images/projects/<slug>/` (ideal: horizontal, mínimo 2400 px de ancho; video `.mp4` sin sonido) y añade `"hero": "/images/projects/<slug>/hero.webp"` en `projects.json`. Sin `hero`, se muestra el logo (`cover`) sobre el fondo crema.
+
 ## Imágenes y video
 
 `public/` contiene versiones optimizadas (WebP y MP4). Los originales de Framer están en `originals/`

@@ -4,6 +4,7 @@ import projects from '../data/projects.json';
 import LoopVideo from '../components/LoopVideo.jsx';
 import NotFound from './NotFound.jsx';
 import { staggerIn } from '../motion/stagger.js';
+import { scrollToY } from '../motion/smooth.js';
 
 // El HTML viene de nuestro propio projects.json (permite <strong>, <a>, etc.).
 const Block = ({ block }) =>
@@ -40,7 +41,25 @@ export default function Project() {
   const name = project.name || project.title;
 
   return (
-    <article ref={page} className="page container project">
+    <article ref={page} className="project">
+      {/* Apertura a pantalla completa: imagen o video propios (`hero`), o el logo sobre el crema de la transición. */}
+      <section className="project-hero" aria-label={`${name}, project opening`}>
+        {project.hero ? (
+          project.hero.endsWith('.mp4')
+            ? <LoopVideo src={project.hero} label={`${name}, project opening`} />
+            : <img src={project.hero} alt={`${name}, project opening`} fetchpriority="high" decoding="async" />
+        ) : (
+          <img className="is-logo" src={project.cover} alt={`${name} logo`} fetchpriority="high" decoding="async" />
+        )}
+        <button type="button" className="scroll-down is-icon" aria-label="Scroll to project details" onClick={() => scrollToY(window.innerHeight)}>
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2.1" aria-hidden="true">
+            <rect x="1.05" y="1.05" width="19.9" height="19.9" rx="4" />
+            <path d="M11 5.5v10.5M6.5 11.5 11 16l4.5-4.5" />
+          </svg>
+        </button>
+      </section>
+
+      <div className="page container project-main">
       <header>
         <h1 className="display">{project.headline}</h1>
         {project.subtitle && <p className="project-subtitle">{project.subtitle}</p>}
@@ -61,7 +80,7 @@ export default function Project() {
               {s.body.map((b, i) => <Block key={i} block={b} />)}
             </div>
             {s.image && (s.image.endsWith('.mp4')
-              ? <LoopVideo src={s.image} label={s.imageAlt || `${name}: ${s.heading}`} />
+              ? <LoopVideo src={s.image} label={s.imageAlt || `${name}: ${s.heading}`} ratio={s.imageWidth && s.imageHeight ? `${s.imageWidth} / ${s.imageHeight}` : undefined} />
               : <img src={s.image} alt={s.imageAlt || `${name}: ${s.heading}`} width={s.imageWidth} height={s.imageHeight} loading="lazy" decoding="async" />)}
           </section>
         ))}
@@ -95,6 +114,7 @@ export default function Project() {
           </Link>
         )}
       </nav>
+      </div>
     </article>
   );
 }

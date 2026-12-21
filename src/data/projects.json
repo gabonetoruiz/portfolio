@@ -430,6 +430,137 @@
     "wide": []
   },
   {
+    "slug": "psg-kit-2017-18",
+    "title": "Paris Saint-Germain Kit 2017/18",
+    "name": "Paris Saint-Germain",
+    "year": "2017",
+    "tags": [
+      "Kit Design",
+      "Sportswear",
+      "Football"
+    ],
+    "cover": "/images/projects/psg-kit-2017-18/cover.webp",
+    "hero": "/images/projects/psg-kit-2017-18/hero.mp4",
+    "headline": "Paris Saint-Germain Kit 2017/18",
+    "intro": [
+      {
+        "type": "p",
+        "html": "The PSG is undoubtedly not only one of the best soccer clubs in Europe, but also one of the top clubs of the world. Every great team deserves a great branding, sports kit and corporate identity."
+      },
+      {
+        "type": "p",
+        "html": "Our approach to the club, began with the arrival of the new owners, Oryx Qatar Sports Investments (QSi) and president Nasser Al-Khelaifi. They established an extremely ambitious project, incarnated by Zlatan Ibrahimović, the club's all-time leading goal scorer (156 goals between 2012 and 2016), Edinson Cavani and Marco Verratti. The project that has one aim: to take Paris SG to the summits of the European game, having already transformed the Red-and-Blues into the most successful French club in history, with 33 trophies, including 16 since the arrival of QSi."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The Brief",
+        "body": [
+          {
+            "type": "p",
+            "html": "In January 2017 we had the opportunity to lead the design of the first, second and third equipment that the PSG will wear during the 2017-18 season. We work hand in hand, leading a team of talented sportswear designers and senior executives from QSi."
+          }
+        ],
+        "image": "/images/projects/psg-kit-2017-18/section-1.mp4",
+        "imageWidth": 1080,
+        "imageHeight": 1350,
+        "imageSide": "right"
+      },
+      {
+        "heading": "Challenge",
+        "body": [
+          {
+            "type": "p",
+            "html": "One of the greatest design challenges was to rescue the history of the French sports club founded in 1970, with the red, blue and white traditional colors. The red and blue represent the city of Paris, while the white stands for the nearby commune of Saint-Germain-en-Laye."
+          }
+        ],
+        "image": "/images/projects/psg-kit-2017-18/section-2.webp",
+        "imageWidth": 1200,
+        "imageHeight": 1650,
+        "imageSide": "left"
+      },
+      {
+        "heading": "Solution",
+        "body": [
+          {
+            "type": "p",
+            "html": "We needed to continue with the evolution of their uniforms and their football, as well as show the good moment that the club is going through after the acquisition by QSi in 2011. The result was a design oriented to the future, with color modifications to enhance the traditional red line that vertically divide the jersey as a central element, in addition we thinning this element considering its new notoriety, and also added a unique pattern, never seen before in a soccer uniform design due to its complexity."
+          }
+        ],
+        "image": "/images/projects/psg-kit-2017-18/section-3.webp",
+        "imageWidth": 1200,
+        "imageHeight": 675,
+        "imageSide": "right"
+      },
+      {
+        "heading": "The Fans' Voice",
+        "body": [
+          {
+            "type": "p",
+            "html": "<em>“Certainly one of few professional football shirts to have been designed by a great fashion designer (Daniel Hechter), the jersey of our club - recognizable among a thousand - is blue with a red central band. This is PARIS SAINT-GERMAIN: in France or in Europe, it is by this shirt that we are identified.”</em>"
+          },
+          {
+            "type": "p",
+            "html": "— PSG fans protest against the 2009-10 shirt in a joint statement in the summer of 2009."
+          }
+        ],
+        "image": "/images/projects/psg-kit-2017-18/section-4.webp",
+        "imageWidth": 1200,
+        "imageHeight": 615,
+        "imageSide": "left"
+      }
+    ],
+    "gallery": [
+      [
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-01.webp",
+          "width": 900,
+          "height": 1080
+        },
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-02.webp",
+          "width": 900,
+          "height": 1238
+        },
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-03.webp",
+          "width": 900,
+          "height": 1238
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-04.webp",
+          "width": 900,
+          "height": 1080
+        },
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-05.webp",
+          "width": 900,
+          "height": 1238
+        },
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-06.webp",
+          "width": 900,
+          "height": 1238
+        }
+      ],
+      [
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-07.webp",
+          "width": 900,
+          "height": 1080
+        },
+        {
+          "src": "/images/projects/psg-kit-2017-18/gallery-08.webp",
+          "width": 900,
+          "height": 1238
+        }
+      ]
+    ],
+    "wide": []
+  },
+  {
     "slug": "tokentribe-crypto-exchange",
     "title": "TokenTribe Crypto Exchange",
     "name": "TokenTribe",
