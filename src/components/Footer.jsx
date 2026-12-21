@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { footerLinks, site } from '../data/site.js';
 import ArrowButton from './ArrowButton.jsx';
 import Logo from './Logo.jsx';
+import letters from '../assets/hero/name-letters.svg';
+import star from '../assets/hero/name-star-red.svg';
 
 function LocalTime() {
   const [now, setNow] = useState(() => new Date());
@@ -23,6 +25,11 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container">
+        {/* El SVG del nombre del hero, estático y en un recuadro. La estrella va en el rojo original (en el hero es cian para dar contraste). */}
+        <div className="footer-name" aria-hidden="true">
+          <img src={letters} alt="" width="3080" height="360" />
+          <img className="footer-name-star" src={star} alt="" width="3080" height="360" />
+        </div>
         <div className="footer-grid">
           <div>
             <Link to="/contact" className="footer-cta">
@@ -32,13 +39,15 @@ export default function Footer() {
               Made with love in {site.location}.
             </p>
             <LocalTime />
+          </div>
+          <div className="footer-aside">
+            <div className="footer-links">
+              {footerLinks.filter((l) => l.to || l.href).map((l) => <ArrowButton key={l.label} {...l} />)}
+            </div>
             <p className="footer-contact">
               <a className="muted" href={`mailto:${site.email}`}>{site.email}</a>
               <a className="muted" href={`tel:${site.phone.replaceAll(' ', '')}`}>{site.phone}</a>
             </p>
-          </div>
-          <div className="footer-links">
-            {footerLinks.filter((l) => l.to || l.href).map((l) => <ArrowButton key={l.label} {...l} />)}
           </div>
         </div>
         <div className="footer-bottom">

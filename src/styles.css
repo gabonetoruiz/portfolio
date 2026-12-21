@@ -171,13 +171,18 @@ a, button, .arrow-button { font-family: var(--mono); }
 /* Footer */
 .footer { position: relative; z-index: 0; background: var(--white); padding-block: 60px 40px; }
 main { position: relative; z-index: 1; background: var(--white); }
+.footer-name { --pad: clamp(12px, 2.4vw, 32px); position: relative; border: 1px solid var(--dark); border-radius: 12px; padding: var(--pad); margin-bottom: clamp(24px, 3.5vw, 40px); }
+.footer-name img { display: block; width: 100%; height: auto; }
+/* Las letras del SVG son blancas (el hero las mezcla con el fondo): aquí van en negro */
+.footer-name img:first-child { filter: invert(1); }
+.footer-name .footer-name-star { position: absolute; top: var(--pad); left: var(--pad); width: calc(100% - 2 * var(--pad)); height: calc(100% - 2 * var(--pad)); }
 .footer-grid { display: grid; gap: 32px; }
 .footer-cta { display: inline-flex; align-items: center; min-height: 44px; gap: 12px; font-size: 24px; font-weight: 500; margin-bottom: 16px; }
 .local-time { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 24px; font-size: clamp(36px, 11vw, 56px); line-height: 1.1; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .local-time-label { color: #767676; }
 .rule { width: clamp(32px, 6vw, 64px); height: 2px; background: #aaa; }
 .footer-contact a { display: flex; align-items: center; min-height: 44px; }
-.footer-contact { display: flex; flex-direction: column; align-items: flex-start; margin-top: 24px; }
+.footer-contact { display: flex; flex-direction: column; align-items: flex-start; margin-top: 16px; }
 .footer-links { display: grid; gap: 12px; align-content: start; }
 .footer-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; }
 .arrow-button { white-space: nowrap; font-weight: 600; display: flex; align-items: center; justify-content: space-between; gap: 32px; height: 40px; padding-inline: 15px; border: 1px solid var(--dark); border-radius: 4px; font-size: 16px;  transition: background .2s, color .2s, scale .2s var(--ease-out); }
@@ -271,11 +276,11 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .testimonials-grid { grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
   .testimonials-left { position: sticky; top: 120px; min-height: min(480px, 70vh); justify-content: space-between; }
 
-  .footer { padding-block: 80px; }
+  .footer { padding-block: 48px 32px; }
   .local-time { font-size: clamp(44px, 5vw, 72px); }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
   .footer-cta { font-size: 28px; }
-  .footer-links { padding-top: 60px; gap: 16px; }
+  .footer-links { gap: 16px; }
   .footer-links .arrow-button { font-size: 20px; }
 
   .work-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -316,7 +321,7 @@ a.arrow-button:hover { background: var(--black); color: var(--white); }
   .dock-links .dock-cta:hover { background: var(--hero); color: var(--white); }
   .dock :focus-visible { outline-color: var(--white); }
 }
-@media (min-width: 810px) and (min-height: 640px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 810px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
   /* El footer queda fijo abajo y se descubre cuando el contenido termina de subir */
   .footer { position: sticky; bottom: 0; }
 }
